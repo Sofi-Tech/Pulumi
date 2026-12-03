@@ -11,19 +11,19 @@
     "@types/crypto-js": "^4.1.1",
     "@types/jsonwebtoken": "^9.0.0",
     "@types/node": "^18.11.18",
-    "eslint": "^8.31.0",
+    "eslint": "^8.57.1",
     "eslint-config-mahir": "^0.0.18",
     "prettier": "^2.8.1",
-    "ts-node": "^10.9.1",
+    "ts-node": "^10.9.2",
     "typescript": "^4.9.4"
   },
   "dependencies": {
-    "@pulumi/aws": "^5.25.0",
-    "@pulumi/awsx": "^1.0.1",
-    "@pulumi/pulumi": "^3.50.2",
-    "crypto-js": "^4.1.1",
+    "@pulumi/aws": "^5.43.0",
+    "@pulumi/awsx": "^1.0.6",
+    "@pulumi/pulumi": "^3.279.0",
+    "crypto-js": "^4.2.0",
     "dotenv": "^16.0.3",
-    "jsonwebtoken": "^9.0.0"
+    "jsonwebtoken": "^9.0.3"
   },
   "imports": {
     "#tables/*": [
@@ -38,6 +38,21 @@
     "#utils/*": [
       "./utils/*.ts"
     ]
+  },
+  "resolutions": {
+    "aws-sdk@^2.0.0": "^2.1693.0",
+    "brace-expansion@^1.1.7": "^1.1.22",
+    "cross-spawn@^7.0.2": "^7.1.2",
+    "cross-spawn@^7.0.3": "^7.1.2",
+    "lodash@^4.17.21": "^4.18.1",
+    "minimatch@^3.0.4": "^3.1.5",
+    "minimatch@^3.0.5": "^3.1.5",
+    "minimatch@^3.1.1": "^3.1.5",
+    "minimatch@^3.1.2": "^3.1.5",
+    "semver@2 || 3 || 4 || 5": "^5.7.2",
+    "semver@^5.4.0": "^5.7.2",
+    "semver@^6.3.0": "^6.3.1",
+    "uuid@8.0.0": "^11.1.1"
   },
   "packageManager": "yarn@3.3.0"
 }
